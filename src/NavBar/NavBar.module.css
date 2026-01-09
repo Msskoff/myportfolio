@@ -1,0 +1,27 @@
+.navbarContainer{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    max-height: 20vh;
+    gap:  10px;
+    background-color: cadetblue;
+    
+}
+
+
+.itemList{
+    display: flex;
+    flex-direction: row;
+    list-style: none;  
+}
+
+.item{
+    background-color: orange;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 7px;
+    margin: 15px; 
+    
+}
+
+ 
